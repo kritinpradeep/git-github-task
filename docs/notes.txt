@@ -1,1 +1,5 @@
 This is my Git practice project.
+
+Git is a distributed version control system.
+Git tracks changes to files.
+Git allows developers to collaborate.
